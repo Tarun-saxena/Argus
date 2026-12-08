@@ -4,6 +4,8 @@
 
 Argus continuously scans GitHub repositories, uses AI to analyze every open issue for difficulty and required skills, and recommends the ones that genuinely match your experience — no more scrolling through hundreds of stale "good first issue" labels hoping for the best.
 
+![Argus](./.github/assets/argus-hero.png)
+
 ---
 
 ## Why Argus exists
